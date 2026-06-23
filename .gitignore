@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+models/
+output/
+*.pkl
+*.pt
+*.pth
+
+bert-base-uncased/
+.env
+.venv/
+venv/
